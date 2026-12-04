@@ -149,6 +149,6 @@ Use the button in the Quick Start section.
 
 ---
 
-*Rainbow Six Siege · Updated 2026-12-03 · Shared under the MIT License*
+*Rainbow Six Siege · Updated 2026-12-04 · Shared under the MIT License*
 
-<!-- rev 2026-12-03 -->
+<!-- rev 2026-12-04 -->
